@@ -4,6 +4,11 @@
 * http://lists.osuosl.org/pipermail/replicant/Week-of-Mon-20150413/000700.html ([mirror](http://replicant.osuosl.narkive.com/2OI1L8kR/a-crowdfunding-campaign-to-build-a-free-baseband#post18))
 * http://www.kosagi.com/forums/viewtopic.php?id=189
 
+## Roadmap
+
+* 0.9: Save DB as YAML file #3.
+* 1.0: Switch to https://github.com/pfalcon/picotui to enable decent UI.
+
 ## Related projects
 
 ### Instruction semantics and its evaluation
