@@ -9,6 +9,10 @@
 * 0.9: Save DB as YAML file #3.
 * 1.0: Switch to https://github.com/pfalcon/picotui to enable decent UI.
 
+## DB Migration
+
+ScratchABit may update saved state ("DB") format between different versions. [[DBMigration]] discusses how to migrate database.
+
 ## Related projects
 
 ### Instruction semantics and its evaluation
